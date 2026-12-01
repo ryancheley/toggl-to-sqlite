@@ -52,7 +52,7 @@ mkdocstrings==0.30.1
     #   mkdocstrings-python
 mkdocstrings-python==1.16.12
     # via mkdocstrings
-packaging==26.3
+packaging==26.4
     # via mkdocs
 pathspec==0.11.2
     # via mkdocs
